@@ -1,4 +1,4 @@
-# fake-news-detection_
+# fake-news-detection
 https://fake-news-detector0.streamlit.app/
 
 
